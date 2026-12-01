@@ -1,72 +1,53 @@
-# 바이럴 레이더 — 2026-11-30
+# 바이럴 레이더 — 2026-12-01
 
-수집 영상 601건 · 곡 후보 58곡 · 독립 진영 2개 이상 + 조회 800회 이상 → 6곡
+수집 영상 595건 · 곡 후보 64곡 · 독립 진영 2개 이상 + 조회 800회 이상 → 4곡
 
 | # | 곡 | 진입 | 진영 | 어제比 | 조회수 | 최대구독 | Shazam |
 |---|-----|------|------|--------|--------|----------|--------|
-| 1 | **최유리 – 생각을 멈추다 보면** | 10일차 | 5.5 | +4.6 | 10.4만 | 89.9만 | — |
-| 2 | **YENA _사쿠란보 – J-POP REMAKE Vol.5** | 4일차 | 2.0 | +0.0 | 483.7만 | 159.0만 | — |
-| 3 | **래원 – 먼치킨** | 11일차 | 4.0 | +0.7 | 13.0만 | 45.3만 | — |
-| 4 | **이게 나한테는 공식 뮤비야!🥹🫶 – 삐그덕 Live with 조이 ]** | 13일차 | 2.0 | +1.0 | 790.5만 | 80.2만 | — |
-| 5 | **TWS – 내 이름을 불러줘** | 27일차 | 2.0 | +1.0 | 10.2만 | 1070.0만 | — |
-| 6 | **ATEEZ – UP** | 16일차 | 2.5 | +0.6 | 3731.2만 | 2060.0만 | ⚠ 진입 |
+| 1 | **BIGBANG – 기립** | 10일차 | 4.0 | +0.7 | 541.3만 | 2280.0만 | — |
+| 2 | **맥도날드 랩 – 존박 , 곽진언** | 16일차 | 2.0 | +1.0 | 65.3만 | 1,010 | — |
+| 3 | **BESTie – Love Options** | 54일차 | 2.5 | +0.6 | 1414.6만 | 2060.0만 | ⚠ 진입 |
+| 4 | **RESCENE – With** | 38일차 | 2.5 | +0.6 | 413.6만 | 2280.0만 | ⚠ 진입 |
 
 ---
 
-### 1. 최유리 – 생각을 멈추다 보면
+### 1. BIGBANG – 기립
 
-- 점수 **3.2** · 진입 10일차 (최초 포착 2026-11-20)
-- 독립 진영 **5.5개** (어제 대비 +4.6, 원시 채널 6개)
-- 누적 조회 10.4만 (오늘 +3.5만)
-- 최대 채널 규모 89.9만 구독
-- 채널: Mhz 므흐즈: MBC RADIO, wook, 모리 mori, 오브 뮤직 - OVV MUSIC, 웅키, 최유리 Choi Yu Ree
-- 대표 영상: [생각을 멈추다 보면](https://youtu.be/nYLfxJiJgfU)
+- 점수 **0.64** · 진입 10일차 (최초 포착 2026-11-21)
+- 독립 진영 **4.0개** (어제 대비 +0.7, 원시 채널 6개) · 원시 6개 중 양산채널 1개 제외
+- 누적 조회 541.3만 (오늘 +22.6만)
+- 최대 채널 규모 2280.0만 구독
+- 채널: ERRDAY DRIP (얼데이드립), JH Playlist, Mnet K-POP, 알파, 웅키, 팝샼 Pop Shark
+- 대표 영상: [기립](https://youtu.be/FHl9ST9GaKE)
 
-### 2. YENA _사쿠란보 – J-POP REMAKE Vol.5
+### 2. 맥도날드 랩 – 존박 , 곽진언
 
-- 점수 **1.91** · 진입 4일차 (최초 포착 2026-11-26)
-- 독립 진영 **2.0개** (어제 대비 +0.0, 원시 채널 2개)
-- 누적 조회 483.7만 (오늘 +15.7만)
-- 최대 채널 규모 159.0만 구독
-- 채널: kclips, 동네친구 강나미 [Kangnami]
-- 대표 영상: [J-POP REMAKE Vol.5](https://youtu.be/S5dTQf2y3iA)
-
-### 3. 래원 – 먼치킨
-
-- 점수 **1.02** · 진입 11일차 (최초 포착 2026-11-19)
-- 독립 진영 **4.0개** (어제 대비 +0.7, 원시 채널 6개) · 원시 6개 중 양산채널 2개 제외
-- 누적 조회 13.0만 (오늘 +7,808)
-- 최대 채널 규모 45.3만 구독
-- 채널: 弘大湯米, 노래제목가사, 명반만올림, 소리문장, 송알송알, 알파
-- 대표 영상: [먼치킨](https://youtu.be/JI2_tWyhuqY)
-
-### 4. 이게 나한테는 공식 뮤비야!🥹🫶 – 삐그덕 Live with 조이 ]
-
-- 점수 **0.98** · 진입 13일차 (최초 포착 2026-11-17)
+- 점수 **0.6** · 진입 16일차 (최초 포착 2026-11-15)
 - 독립 진영 **2.0개** (어제 대비 +1.0, 원시 채널 2개)
-- 누적 조회 790.5만 (오늘 +753.8만)
-- 최대 채널 규모 80.2만 구독
-- 채널: Crush, 바코드 플레이리스트
-- 대표 영상: [삐그덕 Live with 조이](https://youtu.be/v_71o1VU28o)
+- 누적 조회 65.3만 (오늘 +0)
+- 최대 채널 규모 1,010 구독
+- 채널: Orange Music - 보면서 부르는 노래, 챠무치
+- 대표 영상: [존박 , 곽진언](https://youtu.be/iVKiWyUsFe8)
 
-### 5. TWS – 내 이름을 불러줘
+### 3. BESTie – Love Options
 
-- 점수 **0.29** · 진입 27일차 (최초 포착 2026-11-03)
-- 독립 진영 **2.0개** (어제 대비 +1.0, 원시 채널 2개)
-- 누적 조회 10.2만 (오늘 +5,133)
-- 최대 채널 규모 1070.0만 구독
-- 채널: KBS 레전드 케이팝, M2
-- 대표 영상: [내 이름을 불러줘](https://youtu.be/9j3TN8RWMpM)
-
-### 6. ATEEZ – UP
-
-- 점수 **0.1** · 진입 16일차 (최초 포착 2026-11-14)
+- 점수 **0.11** · 진입 54일차 (최초 포착 2026-10-08)
 - 독립 진영 **2.5개** (어제 대비 +0.6, 원시 채널 4개)
-- 누적 조회 3731.2만 (오늘 +54.6만)
+- 누적 조회 1414.6만 (오늘 +374.2만)
 - 최대 채널 규모 2060.0만 구독
 - ⚠ **Shazam 한국 200 진입 — 이미 대중까지 넘어감. 커버 타이밍 늦었을 수 있음**
-- 채널: KBS Kpop, KBS WORLD TV, KQ ENTERTAINMENT, MBCkpop
-- 대표 영상: [UP](https://youtu.be/SGovymtCzvA)
+- 채널: K-EVER KPOP LIVE [VOD], KBS WORLD TV, MBCkpop, WAWA KPOPSTAGE
+- 대표 영상: [Love Options](https://youtu.be/yWuDTKE3gUE)
+
+### 4. RESCENE – With
+
+- 점수 **0.1** · 진입 38일차 (최초 포착 2026-10-24)
+- 독립 진영 **2.5개** (어제 대비 +0.6, 원시 채널 4개)
+- 누적 조회 413.6만 (오늘 +50.2만)
+- 최대 채널 규모 2280.0만 구독
+- ⚠ **Shazam 한국 200 진입 — 이미 대중까지 넘어감. 커버 타이밍 늦었을 수 있음**
+- 채널: Disney Korea, KBS WORLD TV, MBCkpop, Mnet K-POP
+- 대표 영상: [With](https://youtu.be/SfC1yCQV_yw)
 
 ---
 
@@ -74,14 +55,14 @@
 
 _진영이 더 안 늘어. 참고용이고 노릴 구간은 지났어._
 
-- **Way Ched , 언텔 – 히스테리 )** · 5일차 · 진영 1.5 · 조회 17.0만
-- **미나미 – 사랑해볼래, 나** · 11일차 · 진영 5.5 · 조회 8.4만
-- **머무르 MEOMURU – 꿈꾸던 어른이 되었나요?** · 20일차 · 진영 2.0 · 조회 15.6만
-- **NEON 1위 트로피의 쓰임새 – A2O LITE** · 40일차 · 진영 1.0 · 조회 563.9만
-- **🌼컴퓨터가 부른 최초의 노래💾 – Daisy Bell** · 14일차 · 진영 1.0 · 조회 32.0만
-- **저스디스 – 살짝 Freestyle** · 19일차 · 진영 4.0 · 조회 32.7만
-- **BIGBANG – 기립** · 9일차 · 진영 3.0 · 조회 518.7만
-- **맥도날드 랩 – 존박 , 곽진언** · 15일차 · 진영 2.0 · 조회 142.3만
+- **Way Ched , 언텔 – 히스테리 )** · 6일차 · 진영 1.5 · 조회 17.9만
+- **YENA _사쿠란보 – J-POP REMAKE Vol.5** · 5일차 · 진영 2.0 · 조회 501.0만
+- **미나미 – 사랑해볼래, 나** · 12일차 · 진영 5.5 · 조회 8.4만
+- **최유리 – 생각을 멈추다 보면** · 11일차 · 진영 5.5 · 조회 11.2만
+- **NEON 1위 트로피의 쓰임새 – A2O LITE** · 41일차 · 진영 1.0 · 조회 578.0만
+- **전세연 – 이름 없는 계절 딩고뮤직 dingo Music** · 5일차 · 진영 1.0 · 조회 8.3만
+- **머무르 MEOMURU – 꿈꾸던 어른이 되었나요?** · 21일차 · 진영 1.0 · 조회 16.8만
+- **🌼컴퓨터가 부른 최초의 노래💾 – Daisy Bell** · 15일차 · 진영 1.0 · 조회 32.3만
 
 ---
 
@@ -89,21 +70,21 @@ _진영이 더 안 늘어. 참고용이고 노릴 구간은 지났어._
 
 _여기서 채널이 하나 더 붙으면 위 표로 올라온다._
 
-- **RESCENE – With** · 37일차 · 조회 363.4만 · (진영 1.5) · [영상](https://youtu.be/SfC1yCQV_yw)
-- **Panda Gomm, 양홍원 – 오보** · 0일차 · 조회 8.8만 · (진영 1.0) · [영상](https://youtu.be/_TSVuCm4knI)
-- **먼데이 키즈 , 곽범 – 오로라** · 0일차 · 조회 4,396 · (오늘 미확인) · [영상](https://youtu.be/68y0SUoijno)
-- **이제서야 보여 🟠 DREAMERS – Listen Out Loud /팝송추천** · 0일차 · 조회 2,145 · (오늘 미확인) · [영상](https://youtu.be/Z8sFnOqXGec)
-- **김재원피스 OST – 우리들의 영웅** · 0일차 · 조회 2,107 · (오늘 미확인) · [영상](https://youtu.be/bGFefo8zBNQ)
-- **이영훈 – 환희** · 1일차 · 조회 1,387 · (오늘 미확인) · [영상](https://youtu.be/OZvQ59t2v4k)
-- **20261129 – 리센느** · 0일차 · 조회 1,166 · (오늘 미확인) · [영상](https://youtu.be/GRfJnrY_9v0)
-- **Ed Sheeran – Shape of You** · 0일차 · 조회 993 · (오늘 미확인) · [영상](https://youtu.be/_hdBPUQN2qM)
-- **전세연 – 이름 없는 계절 딩고뮤직 dingo Music** · 4일차 · 조회 8.2만 · (진영 1.0) · [영상](https://youtu.be/G-dav-zqVrw)
-- **순순희 , 백예슬 – 흰눈** · 0일차 · 조회 471 · (오늘 미확인) · [영상](https://youtu.be/DOiW08zo0Dk)
-- **🥀차라리 날 잊어줘 – Hayes Mint** · 0일차 · 조회 466 · (오늘 미확인) · [영상](https://youtu.be/BgQmfxWmXEk)
-- **지금 꿈을 이루었나요? – ai작곡** · 0일차 · 조회 347 · (오늘 미확인) · [영상](https://youtu.be/_JuEHTt0OfA)
-- **꿈꾸는 어른이 되었나요 – 리마스터 사운드** · 3일차 · 조회 9.1만 · (진영 1.0) · [영상](https://youtu.be/DqOXl66KNk8)
-- **하현상 – 불꽃놀이** · 0일차 · 조회 153 · (오늘 미확인) · [영상](https://youtu.be/N5-dB1jbbMc)
-- **리센느 – With** · 32일차 · 조회 140 · (오늘 미확인) · [영상](https://youtu.be/NmSlGERAaNY)
+- **잔나비 – 주저하는 연인들을 위해** · 49일차 · 조회 2.5만 · (오늘 미확인) · [영상](https://youtu.be/q1haLceguPM)
+- **Why Do We Love – 최정철 Karaoke** · 3일차 · 조회 5.4만 · (오늘 미확인) · [영상](https://youtu.be/gh-0AutnE-s)
+- **오늘만은 – 울지말고들어 가사노래 사랑노래 인디음악** · 6일차 · 조회 6,575 · (오늘 미확인) · [영상](https://youtu.be/pInZvFcuVNQ)
+- **ATEEZ – UP Video** · 2일차 · 조회 33.9만 · (진영 1.0) · [영상](https://youtu.be/lY-qHy8T1U0)
+- **Panda Gomm, 양홍원 – 오보** · 1일차 · 조회 9.2만 · (진영 1.0) · [영상](https://youtu.be/_TSVuCm4knI)
+- **태연 – Unspecial** · 0일차 · 조회 854 · (오늘 미확인) · [영상](https://youtu.be/OaloM_pMGlU)
+- **BlackBox.exe – 삭제할 수 없는 파일입니다. 인디음악 얼터너티브 노래추천** · 0일차 · 조회 610 · (오늘 미확인) · [영상](https://youtu.be/PgI8zWx6yhg)
+- **알함브라 궁전의 추억 – 죠지** · 0일차 · 조회 286 · (오늘 미확인) · [영상](https://youtu.be/ExZdkkijPM8)
+- **🎄 KISS OF LIFE – December Glow** · 0일차 · 조회 275 · (오늘 미확인) · [영상](https://youtu.be/KvBP_iprw_U)
+- **꿈꾸는 어른이 되었나요 – 리마스터 사운드** · 4일차 · 조회 9.1만 · (진영 1.0) · [영상](https://youtu.be/DqOXl66KNk8)
+- **안 본다니까 – Korean Indie Pop MV 한영** · 20일차 · 조회 380 · (오늘 미확인) · [영상](https://youtu.be/8jawQxcvMj8)
+- **可能 DJ 버전 듣기 – 중국 노래** · 0일차 · 조회 76 · (오늘 미확인) · [영상](https://youtu.be/HRBAq2OpKEA)
+- **​또 너야 – 끝은 늘 똑같은 찌질한 연애의 기록** · 0일차 · 조회 51 · (오늘 미확인) · [영상](https://youtu.be/NZatXt6GaK4)
+- **효린 – My Santa** · 0일차 · 조회 43 · (오늘 미확인) · [영상](https://youtu.be/SEPTJBjiMTg)
+- **나쁜 사람은 없었어 – 감성 인디 R&B** · 0일차 · 조회 38 · (오늘 미확인) · [영상](https://youtu.be/pd9TqdQNbOk)
 
 ---
 
@@ -118,35 +99,35 @@ _여기서 채널이 하나 더 붙으면 위 표로 올라온다._
 | `sped up 가사` | 100 |
 | `인디 노래 가사` | 100 |
 
-2단 검증으로 추가 확보한 영상: 91건
+2단 검증으로 추가 확보한 영상: 94건
 
 API 오류 — 할당량 초과 0건 · 기타 0건
 
 
-걸러낸 영상 — 정크 210 · 한글없음 202 · 파싱실패 57
+걸러낸 영상 — 정크 217 · 한글없음 141 · 파싱실패 86
 
 실제로 긁혀온 제목 표본 20개:
 
-- TAG YOUR LOVE ❤️ |Ishq De Fanniyar 💓💫 |Aesthetic Lyrics Video | #song​ #lyrics​  #love​  #lyrics​
-- 청룡영화상 축하무대 어렵다는 가사의 정체
-- [킴플] 말하고 싶어요 - 한마음 #가사
-- 순순희 (기태), 백예슬 - 흰눈(2027)(가사/Lyrics)
-- [드럼악보] 전국팔도 - 은가은 / 노래방 / 가사 / MR
-- 호미들 - 악! [가사/Lyrics/English]
-- 울고 싶은 날 (Days I Want to Cry) - 슈퍼노바 | 가사 Lyrics | 위로 발라드 · 엄마 생각나는 노래
-- Sacrifice – Elton John (1989) | Lyrics | Golden Nostalgia #lyricsvideo  #80smusic  #eltonjohn
-- 영어 가사 없이 외국 차트 뚫은 베스티 무대 해외반응 #베스티 #연애의조건 #해외반응
-- Ed Sheeran - Shape of You 노래제목으로가사
-- NOMELON NOLEMON - 우리들의 오컬트 (Our Occult / わたしたちのオカルト) 가사/발음/해석
-- 가사 공모에 들어온 약 3천 편 가운데 목포 청년 문일석의 노랫말이 뽑혀 열아홉 살 이난영이 부른 '목포의 눈물', 일제 검열을 피해 한 구절을 바꿨다는 이야기가 전해진다
-- 조혜련 자매의 가사 분담
-- THESE RAMMSTEIN LYRICS…😳
-- 요즘 케이팝 가사 밤티라고 누가 그러니
-- Do you know the 3rd song?!🎹🎶#shorts #lyrics #songs #song #funny #blowup #funny #explore #viral
-- ✨𝐂𝐊𝐀𝐘 - 𝐋𝐎𝐕𝐄 𝐍𝐖𝐀𝐍𝐓𝐈𝐓𝐈 𝐀𝐄𝐒𝐓𝐇𝐄𝐓𝐈𝐂 𝐋𝐘𝐑𝐈𝐂𝐒 𝐕𝐈𝐃𝐄𝐎 | 𝐋𝐎𝐕𝐄 𝐍𝐖𝐀𝐍𝐓𝐈𝐓𝐈 💀🧡🥶 | #music #lyrics #song
-- Daniela Forgot Her Own Lyrics Mid-Concert 😭 #KATSEYE
-- 기립 제목 진짜 뜻 ㄷㄷ #GiiiRIP #가사해석
-- "그대의 눈물이 내 눈물이 되고" 가사 한 줄에 무너지는  발라드 트롯 😭 MUSUBIRAIN - 나는 그대의 비
+- Dilruba Dilnasheen || Girl Dance || WhatsApp (Lyrics) Dance Status || #shorts #viral #trending
+- 🎄 KISS OF LIFE (키스오브라이프) - December Glow [가사해석/Eng/lyrics]
+- 가사 뜻 알고 들으면 더 설레는 일본 노래
+- 보이넥스트도어 태산, 아버지의 한마디를 가사로 쓰고 데뷔곡 제목까지 지은 멤버 #챱츄 #연예인 #연예계이슈 #스타이야기 #연예인근황 #연예인쇼츠
+- Dilruba Dilnasheen || boy's group Dance || WhatsApp Dance (Lyrics)Status || #trending #dance #shorts
+- 김연자 - 아모르 파티 | 원곡노래방 Karaoke MR 가사
+- 김연자 - 아모르 파티 (원곡 + 가사) | 원곡노래방 AR Karaoke Lyrics
+- 가사가...!!!😳 絶頂讃歌(절정찬가) - 和ぬか(와누카) Live cover #cover #coversong #스트리머 #歌ってみた #vtuber #버튜버 #쇼츠 #버튜버 #커버
+- 여전히 곁에서, 사랑을 보내고 있단 걸 / Lyrics / 가사
+- #lyrics
+- Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed
+- 예준이 가장 꽂힌 가사
+- Don’t Be Cruel – Elvis Presley (1956) | Lyrics #lyricsvideo #50smusic #elvispresley
+- 무대에서 또 가사 까먹은 수현공주
+- TXT(투모로우바이투게더) - Sweet Dreams(가사/Lyrics)
+- 「가사대로 사는 사람들 = 리센느」
+- Boom Clap - Charli XCX (Lyrics)
+- 전주 끝나도 조용한 강민경 겨우 부른 첫 가사가ㅋㅋ
+- Bread - Sweet Surrender (Lyrics)
+- 효린 - My Santa(가사/Lyrics)
 
 ---
 
