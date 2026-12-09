@@ -1,52 +1,41 @@
-# 바이럴 레이더 — 2026-12-08
+# 바이럴 레이더 — 2026-12-09
 
-수집 영상 583건 · 곡 후보 48곡 · 독립 진영 2개 이상 + 조회 800회 이상 → 4곡
+수집 영상 573건 · 곡 후보 57곡 · 독립 진영 2개 이상 + 조회 800회 이상 → 3곡
 
 | # | 곡 | 진입 | 진영 | 어제比 | 조회수 | 최대구독 | Shazam |
 |---|-----|------|------|--------|--------|----------|--------|
-| 1 | **최유리 – 생각을 멈추다 보면** | 18일차 | 8.0 | +5.0 | 14.6만 | 90.0만 | — |
-| 2 | **YENA – 사쿠란보** | 20일차 | 5.0 | +1.7 | 27.9만 | 9.3만 | — |
-| 3 | **YENA _사쿠란보 – J-POP REMAKE Vol.5** | 12일차 | 3.0 | +1.0 | 585.7만 | 159.0만 | — |
-| 4 | **BESTie ベスティ 베스티 – Love Options** | 61일차 | 3.0 | +1.0 | 360.2만 | 2060.0만 | ⚠ 진입 |
+| 1 | **이영훈 – 환희** | 10일차 | 2.0 | +1.6 | 9.7만 | 1.2만 | — |
+| 2 | **머무르 MEOMURU – 꿈꾸던 어른이 되었나요?** | 29일차 | 2.0 | +1.0 | 48.9만 | 2,230 | — |
+| 3 | **래원 – 먼치킨** | 20일차 | 5.5 | +0.9 | 17.0만 | 45.3만 | — |
 
 ---
 
-### 1. 최유리 – 생각을 멈추다 보면
+### 1. 이영훈 – 환희
 
-- 점수 **2.04** · 진입 18일차 (최초 포착 2026-11-20)
-- 독립 진영 **8.0개** (어제 대비 +5.0, 원시 채널 8개)
-- 누적 조회 14.6만 (오늘 +9,636)
-- 최대 채널 규모 90.0만 구독
-- 채널: Mhz 므흐즈: MBC RADIO, morning tv, yorori, 모리 mori, 무디, 빨주노초파남보
-- 대표 영상: [생각을 멈추다 보면](https://youtu.be/nYLfxJiJgfU)
+- 점수 **2.76** · 진입 10일차 (최초 포착 2026-11-29)
+- 독립 진영 **2.0개** (어제 대비 +1.6, 원시 채널 5개) · 원시 5개 중 양산채널 2개 제외
+- 누적 조회 9.7만 (오늘 +9.5만)
+- 최대 채널 규모 1.2만 구독
+- 채널: JH Playlist, Songfor, 국종김, 베어뮤직 BearMusic, 송알송알
+- 대표 영상: [환희](https://youtu.be/JV4X6n415JQ)
 
-### 2. YENA – 사쿠란보
+### 2. 머무르 MEOMURU – 꿈꾸던 어른이 되었나요?
 
-- 점수 **1.86** · 진입 20일차 (최초 포착 2026-11-18)
-- 독립 진영 **5.0개** (어제 대비 +1.7, 원시 채널 6개)
-- 누적 조회 27.9만 (오늘 +4.4만)
-- 최대 채널 규모 9.3만 구독
-- 채널: 2000l, JH Playlist, TRUE DANCESTUDIO   |   트루댄스스튜디오, 멜로디숲, 베어뮤직 BearMusic, 오드
-- 대표 영상: [사쿠란보](https://youtu.be/yfV-UsXPESM)
+- 점수 **1.26** · 진입 29일차 (최초 포착 2026-11-10)
+- 독립 진영 **2.0개** (어제 대비 +1.0, 원시 채널 2개)
+- 누적 조회 48.9만 (오늘 +2.7만)
+- 최대 채널 규모 2,230 구독
+- 채널: Lyreeve, 별이발라드
+- 대표 영상: [꿈꾸던 어른이 되었나요?](https://youtu.be/KwS2bkUV-4s)
 
-### 3. YENA _사쿠란보 – J-POP REMAKE Vol.5
+### 3. 래원 – 먼치킨
 
-- 점수 **0.38** · 진입 12일차 (최초 포착 2026-11-26)
-- 독립 진영 **3.0개** (어제 대비 +1.0, 원시 채널 3개)
-- 누적 조회 585.7만 (오늘 +11.8만)
-- 최대 채널 규모 159.0만 구독
-- 채널: LEVEL UP MUSIC DANCE STUDIO, kclips, 동네친구 강나미 [Kangnami]
-- 대표 영상: [J-POP REMAKE Vol.5](https://youtu.be/S5dTQf2y3iA)
-
-### 4. BESTie ベスティ 베스티 – Love Options
-
-- 점수 **0.11** · 진입 61일차 (최초 포착 2026-10-08)
-- 독립 진영 **3.0개** (어제 대비 +1.0, 원시 채널 3개)
-- 누적 조회 360.2만 (오늘 +11.8만)
-- 최대 채널 규모 2060.0만 구독
-- ⚠ **Shazam 한국 200 진입 — 이미 대중까지 넘어감. 커버 타이밍 늦었을 수 있음**
-- 채널: KBS WORLD TV, MBCkpop, WAWA KPOPSTAGE
-- 대표 영상: [Love Options](https://youtu.be/32C9ADAa4zg)
+- 점수 **0.86** · 진입 20일차 (최초 포착 2026-11-19)
+- 독립 진영 **5.5개** (어제 대비 +0.9, 원시 채널 6개)
+- 누적 조회 17.0만 (오늘 +2,937)
+- 최대 채널 규모 45.3만 구독
+- 채널: ODDPICK | 오드픽, 노래제목가사, 농구시티, 명반만올림, 소리문장, 알파
+- 대표 영상: [먼치킨](https://youtu.be/JI2_tWyhuqY)
 
 ---
 
@@ -54,14 +43,14 @@
 
 _진영이 더 안 늘어. 참고용이고 노릴 구간은 지났어._
 
-- **Why Do We Love – 최정철 Karaoke** · 10일차 · 진영 1.0 · 조회 8.3만
-- **ASH ISLAND – GOOD MOURNING** · 10일차 · 진영 4.5 · 조회 11.7만
-- **미나미 – 사랑해볼래, 나** · 19일차 · 진영 6.0 · 조회 8.7만
-- **머무르 MEOMURU – 꿈꾸던 어른이 되었나요?** · 28일차 · 진영 1.0 · 조회 46.2만
-- **양홍원 – EDENMATE+** · 20일차 · 진영 2.5 · 조회 20.5만
-- **래원 – 먼치킨** · 19일차 · 진영 4.0 · 조회 16.7만
-- **💖재능 미쳐버린 15살 청년 – Hudson Stone** · 9일차 · 진영 1.0 · 조회 21.8만
-- **Way Ched , 언텔 – 히스테리 )** · 13일차 · 진영 2.5 · 조회 21.8만
+- **Why Do We Love – 최정철 Karaoke** · 11일차 · 진영 1.0 · 조회 8.8만
+- **미나미 – 사랑해볼래, 나** · 20일차 · 진영 5.0 · 조회 8.7만
+- **ASH ISLAND – GOOD MOURNING** · 11일차 · 진영 4.5 · 조회 12.0만
+- **최유리 – 생각을 멈추다 보면** · 19일차 · 진영 6.5 · 조회 15.1만
+- **BIGBANG GiiiRIP – ShadowByYoongi** · 136일차 · 진영 1.0 · 조회 166.5만
+- **BIGBANG – 기립** · 18일차 · 진영 3.0 · 조회 627.1만
+- **💖재능 미쳐버린 15살 청년 – Hudson Stone** · 10일차 · 진영 1.0 · 조회 22.0만
+- **양홍원 – EDENMATE+** · 21일차 · 진영 2.0 · 조회 1,271
 
 ---
 
@@ -69,21 +58,21 @@ _진영이 더 안 늘어. 참고용이고 노릴 구간은 지났어._
 
 _여기서 채널이 하나 더 붙으면 위 표로 올라온다._
 
-- **ILLIT POP – BluesideByHope** · 0일차 · 조회 3.8만 · (오늘 미확인) · [영상](https://youtu.be/MRyf6K7LK9o)
-- **스님들이 입는 의 기원 – 왜 조각조각 기워 입을까?** · 0일차 · 조회 1,192 · (오늘 미확인) · [영상](https://youtu.be/Ps10jJlmJqA)
-- **음양 – Let There Be Light** · 0일차 · 조회 206 · (오늘 미확인) · [영상](https://youtu.be/e7cCgLdjEnk)
-- **GOT7 – PYTHON python got7 got7forever kpop overlay edit fyp** · 0일차 · 조회 143 · (오늘 미확인) · [영상](https://youtu.be/zwWYEW8TzAA)
-- **코요태 – 비상** · 0일차 · 조회 58 · (오늘 미확인) · [영상](https://youtu.be/G9wh4RWzJgo)
-- **기억해 – 너는 최고의 선물이었어 감성힙합 이별노래** · 1일차 · 조회 497 · (오늘 미확인) · [영상](https://youtu.be/7gfgn6HuSZM)
-- **네 속도에 맞춰 – 마루J** · 0일차 · 조회 50 · (오늘 미확인) · [영상](https://youtu.be/1sFU8BOy0U8)
-- **🌼 동백꽃 – 김유정 원작 현대적 재각색 🎞️** · 0일차 · 조회 47 · (오늘 미확인) · [영상](https://youtu.be/j3gXrX7PzWI)
-- **CASTLER – 위성** · 0일차 · 조회 42 · (오늘 미확인) · [영상](https://youtu.be/QWX-e4jRMgc)
-- **NMIXX – Funky Glitter Christmas** · 0일차 · 조회 41 · (오늘 미확인) · [영상](https://youtu.be/pwzCek-iyVs)
-- **없이 온전히 몰입하는 클래식 – 깊은 울림의 첼로 연주** · 0일차 · 조회 27 · (오늘 미확인) · [영상](https://youtu.be/6uitIUf6VPU)
-- **그래도, 오늘 – 수고했다고 잘 견뎠다고** · 0일차 · 조회 20 · (오늘 미확인) · [영상](https://youtu.be/og3SEGkm7vA)
-- **조이 – 공기** · 0일차 · 조회 18 · (오늘 미확인) · [영상](https://youtu.be/9aHK6zW5SY4)
-- **2BiC – 너와의 크리스마스** · 0일차 · 조회 14 · (오늘 미확인) · [영상](https://youtu.be/l796tU_stHk)
-- **진영 – Deep White** · 0일차 · 조회 14 · (오늘 미확인) · [영상](https://youtu.be/3gb46Avpmt8)
+- **태연 – Unspecial** · 8일차 · 조회 3.6만 · (오늘 미확인) · [영상](https://youtu.be/BIxGgEL7jaY)
+- **허각 – 안녕 너희** · 20일차 · 조회 2.4만 · (오늘 미확인) · [영상](https://youtu.be/AdFT4AnSlcI)
+- **오늘만은 – 울지말고들어 가사노래 사랑노래 인디음악** · 14일차 · 조회 7,621 · (오늘 미확인) · [영상](https://youtu.be/pInZvFcuVNQ)
+- **잠자리 영어 동화 – 부엉 할머니가 읽어 주는 8가지 이야기** · 0일차 · 조회 5,155 · (오늘 미확인) · [영상](https://youtu.be/J_SueWnNTg4)
+- **뭘 올려야 될지 모르겠어요 – 로블계 떡상기원 가쓰 가사쓰기 추천추천추천추천추천추천추천** · 0일차 · 조회 1,071 · (오늘 미확인) · [영상](https://youtu.be/DRWbFNrKsFI)
+- **⭐ Forever Young – 알파빌** · 0일차 · 조회 805 · (오늘 미확인) · [영상](https://youtu.be/m84SACpnjeg)
+- **Rasputin – Boney M 1.0 배속** · 0일차 · 조회 784 · (오늘 미확인) · [영상](https://youtu.be/CHHzXHieM_4)
+- **ILLIT POP – BluesideByHope** · 1일차 · 조회 3.9만 · (오늘 미확인) · [영상](https://youtu.be/MRyf6K7LK9o)
+- **괜찮아요 – 혼자 버티는 밤에 듣는 인디 발라드** · 0일차 · 조회 303 · (오늘 미확인) · [영상](https://youtu.be/03BvP_V1Iro)
+- **느슨히 – 그대는 그대로** · 0일차 · 조회 252 · (오늘 미확인) · [영상](https://youtu.be/07YcUiDsayU)
+- **나만 그런건가요? – 열심히 살았는데 제자리인 사람들에게** · 0일차 · 조회 160 · (오늘 미확인) · [영상](https://youtu.be/cxL1T4O1vyE)
+- **부축해줘 – 느린 오차** · 0일차 · 조회 144 · (오늘 미확인) · [영상](https://youtu.be/BlxHFWk9csY)
+- **내일은 조금 넓기를 – 버거운 하루를 건너는 청춘 인디 8곡** · 0일차 · 조회 93 · (오늘 미확인) · [영상](https://youtu.be/TrzZJONXkmw)
+- **이엔 – 그대도 나를** · 0일차 · 조회 86 · (오늘 미확인) · [영상](https://youtu.be/8MQGKPLy8jE)
+- **가장 따뜻한 캐롤 – 크리스마스** · 1일차 · 조회 34 · (오늘 미확인) · [영상](https://youtu.be/oSN9bxUMToU)
 
 ---
 
@@ -98,35 +87,35 @@ _여기서 채널이 하나 더 붙으면 위 표로 올라온다._
 | `sped up 가사` | 100 |
 | `인디 노래 가사` | 100 |
 
-2단 검증으로 추가 확보한 영상: 75건
+2단 검증으로 추가 확보한 영상: 66건
 
 API 오류 — 할당량 초과 0건 · 기타 0건
 
 
-걸러낸 영상 — 정크 206 · 한글없음 226 · 파싱실패 42
+걸러낸 영상 — 정크 235 · 한글없음 151 · 파싱실패 72
 
 실제로 긁혀온 제목 표본 20개:
 
-- Humnava mere 💔 | Asthetic Lyrics | #shorts #song #lyrics #asthetic #status #jubinnautiyal #music
-- 창문에 서린 눈 ( 가사 | Lyrics ) - 윤슬 YUNSEUL
-- Aesthetic Lyrics Video Editing Tutorial ❤️ | Anime Lyrics Edit | Smooth Reels Editing
-- (2003) 코요태 - 비상 [싱크가사/Lyric Video]
-- 🧡기쁨슬픔아름다운마음 #악뮤 #꿈꾸던어른 #머무르 #감성음악 #노래 #가사
-- 첫차의 입김 ( 가사 | Lyrics ) - 윤슬 YUNSEUL
-- 가슴을 후벼파네요… 나이 드니 가사가 내 얘기 같아 - 가슴에 묻은 사랑 #shorts
-- 거창한 꿈이 없어도 행복할 수 있더라 #Shorts #가사좋은노래
-- MJ(엠제이) - 아스팔트 위의 고래 [가사/Lyrics/English]
-- 이정표(가사) #김용빈 #이정표 #오기택 #7080가요 #드라이브음악
-- 음악만 올리면 끝! AI가 음악 분위기 맞춰 가사와 영상까지 자동으로 만들어줍니다
-- 새벽 택배 트럭 ( 가사 | Lyrics ) - 윤슬 YUNSEUL
-- 2BiC(투빅) - 너와의 크리스마스(Wish Come True)(가사/Lyrics)
-- 신현준 트로트 - 내 땀으로 세운 인생 (다른 버전) | 가사 | #Shorts 3
-- 신현준 트로트 - 내 땀으로 세운 인생 (다른 버전) | 가사 | #Shorts 2
-- 신현준 트로트 - 내 땀으로 세운 인생 (다른 버전) | 가사
-- 신현준 트로트 - 내 땀으로 세운 인생 (다른 버전) | 가사 | #Shorts 1
-- 가사는 사람, 노래는 AI — 이건 'AI 노래'일까? #shorts
-- NMIXX - Funky Glitter Christmas (Band Ver.)(가사/Lyrics)
-- 보헤미안 랩소디 가사에 담긴 이야기 #퀸 #보헤미안랩소디 #팝송 #김재이 #팝송월드컵
+- Mujhe nahi pata yrr...🥀black screen lyrics status#shorts #trending #lyrics #viral
+- Guzarish ❤️‍🩹 | Satinder Sartaaj | Aesthetic lyrics #youtubeshorts #song #lyrics #love #shorts
+- 정윤선 🎵 #먼훗날 노래가사 #늘솔공원 겨울 연못
+- Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | ishowspeed
+- These Singers' Reactions to Forgetting Their Lyrics Are So Real!
+- 노래를 틀면 가사가 춤추는 일본 스피커
+- 시험 기간만 되면 생각난다는 투바투 타이틀곡 가사 #TXT
+- [Lyrics / 가사[KOR/ENG]] 2ffect - 객관식 / 그 선택엔 책임이 달려있을지라도 우린 선택해 그게 우리 다운 방법일테니까!
+- [악보/가사] Rasputin / Boney M 1.0 배속
+- #한편의시가되리#신승태#시인#로멘스#스윗#가사#곡#아름다음#득음보이스#느낌#사랑#힐링#최고#장항꽃게축제
+- 이무진 - 파스텔 [가사/Lyrics/English]
+- 최유리 - 가리워진 길(두번째 시그널 OST Part.1)(가사/Lyrics)
+- 리니지m [리세장인] 2차 케어 결과는...?! 가사와 법사님들의 의견은...?
+- 정기고 - Misty [가사/Lyrics/English]
+- 임바다 - 달팽이(우리들의 발라드 2 Story 10)(가사/Lyrics)
+- 정기고 - Misty(가사/Lyrics)
+- [322] ⭐ Forever Young – 알파빌 (1984) | 명곡 가사 익히기 | 영원히 젊고 싶은 우리들의 노래 | 팝송 영어 한 문장!
+- 최유리 - 가리워진 길(두번째 시그널 OST Part.1) [가사/Lyrics/English]
+- 2절 가사는 소설가가 30분 만에 써 줬습니다 | 이장희 '그건 너' #Shorts
+- Guzarish Satinder Sartaaj JAesthetic Lyrics Video (गुज़ारिश) #guzarish #Shorts #Lyrics#Song #trending
 
 ---
 
