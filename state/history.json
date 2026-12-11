@@ -1,4 +1,660 @@
 {
+ "hootiefrutti": {
+  "artist": "KATSEYE",
+  "title": "Hootie Frutti",
+  "channels": [
+   "UCNhZWOgGgioKY4ix-vzeUxg"
+  ],
+  "views": 0,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "이무진|파스텔": {
+  "artist": "이무진",
+  "title": "파스텔",
+  "channels": [
+   "UCoBcjaSab_CLwBOKe-8Fvjw"
+  ],
+  "views": 811,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-11"
+ },
+ "핑클|화이트l": {
+  "artist": "핑클",
+  "title": "화이트 l",
+  "channels": [
+   "UCFYi06jyOHPcxjNmkH1ZoKw"
+  ],
+  "views": 26,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "첫눈이뭐길래": {
+  "artist": "남규리",
+  "title": "첫눈이 뭐길래",
+  "channels": [
+   "UC0BYRvc56Y1Wikp-R2y4jSw"
+  ],
+  "views": 3,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "강다니엘|blue": {
+  "artist": "강다니엘",
+  "title": "Blue",
+  "channels": [
+   "UC0BYRvc56Y1Wikp-R2y4jSw",
+   "UCgp1DN5kDI_fuC8KxxFWRoQ"
+  ],
+  "views": 17,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "okokok": {
+  "artist": "식케이 , Lil Moshpit",
+  "title": "OK OK OK",
+  "channels": [
+   "UCgp1DN5kDI_fuC8KxxFWRoQ"
+  ],
+  "views": 49,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "내가나에게tome|신승훈": {
+  "artist": "🎶내가 나에게 To me",
+  "title": "신승훈",
+  "channels": [
+   "UCeKMxru3m6hc73_01YyVXnA"
+  ],
+  "views": 731,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "newtrick한줄훔쳐내곡쓰기": {
+  "artist": "ROSÉ",
+  "title": "new trick 한 줄 훔쳐 내 곡 쓰기",
+  "channels": [
+   "UCQOF6sAMFQyHKs_8_wcG2Xw"
+  ],
+  "views": 1176,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "두시탈출컬투쇼": {
+  "artist": "전달력이 엄청난 탁사마의 성대모사",
+  "title": "두시탈출 컬투쇼",
+  "channels": [
+   "UCAmff0euQRf6RwVlbB8PLMw"
+  ],
+  "views": 2169,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "뭘봐|르세라핌": {
+  "artist": "뭘 봐",
+  "title": "르세라핌",
+  "channels": [
+   "UC7duW8TFALXQB_6GcFnEVdg"
+  ],
+  "views": 9683,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "꿈꾸던어른이되었나요": {
+  "artist": "머무르 MEOMURU",
+  "title": "꿈꾸던 어른이 되었나요?",
+  "channels": [
+   "UCI0ABmBMxulkhpB9WGYlcUA"
+  ],
+  "views": 538613,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-11"
+ },
+ "lionelrichie10배속": {
+  "artist": "Hello",
+  "title": "Lionel Richie 1.0 배속",
+  "channels": [
+   "UC_PGr2qBiSS9BwW_RrLbJTg"
+  ],
+  "views": 25,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "라운지재즈그랜드힐탑호텔의하룻밤": {
+  "artist": "존버정신 Survival Spirit",
+  "title": "라운지 재즈 그랜드 힐탑 호텔의 하룻밤",
+  "channels": [
+   "UCprDFBRaN0dJQirZJ3ZoM7g"
+  ],
+  "views": 0,
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-11"
+ },
+ "sequence": {
+  "artist": "아이즈원",
+  "title": "Sequence",
+  "channels": [
+   "UCHEzDsqh6rI_2oANAnVWK3w"
+  ],
+  "views": 11,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "마중|binni": {
+  "artist": "마중",
+  "title": "Binni",
+  "channels": [
+   "UCpkUzMW5hkU-XoV2yKw6_rg"
+  ],
+  "views": 2,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "아름다운나라": {
+  "artist": "익숙해서 몰랐던 아름다움",
+  "title": "아름다운 나라",
+  "channels": [
+   "UCJwQFQGFHp3VoK9rerCnY-Q"
+  ],
+  "views": 0,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "종이비행기의겨울|슬픈발라드": {
+  "artist": "종이비행기의 겨울",
+  "title": "슬픈 발라드",
+  "channels": [
+   "UCAP5BZTwpEoe5GMGxr8wh3Q"
+  ],
+  "views": 0,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "winterlove": {
+  "artist": "보라미유, HAAN",
+  "title": "Winter love",
+  "channels": [
+   "UCylvD44Ks75w-jTw4ie3Crg"
+  ],
+  "views": 159,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "yb|나는나비": {
+  "artist": "YB",
+  "title": "나는 나비",
+  "channels": [
+   "UC9vCusk9EJOW9CKjRcDy1Ow"
+  ],
+  "views": 5,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "단한번의사랑|이수": {
+  "artist": "단 한 번의 사랑",
+  "title": "이수",
+  "channels": [
+   "UCt_a47nXKzjQiqrUr74QRLw"
+  ],
+  "views": 385,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "bigbang|기립": {
+  "artist": "BIGBANG",
+  "title": "기립",
+  "channels": [
+   "UCE7oF-xa-jZ8-V-bvunafFw",
+   "UCbD8EppRX3ZwJSou-TVo90A",
+   "UCoBcjaSab_CLwBOKe-8Fvjw",
+   "UCqFcWKYAO26AQVUbSfTQS5g"
+  ],
+  "views": 5523982,
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-11"
+ },
+ "nofkery": {
+  "artist": "식케이 , Lil Moshpit",
+  "title": "NO F KERY",
+  "channels": [
+   "UC9_U_zuqc2D1ik4xhVzOHnw",
+   "UCGuE0TrBNIZKfordUwAQe2w",
+   "UC_TZbcv_bKyhg_6EKjBw1cQ"
+  ],
+  "views": 167123,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "hudsonstone": {
+  "artist": "💖재능 미쳐버린 15살 청년",
+  "title": "Hudson Stone",
+  "channels": [
+   "UCg86gCCgZGWkoHk8c015cQQ"
+  ],
+  "views": 225065,
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-12-11"
+ },
+ "goodmourning": {
+  "artist": "ASH ISLAND",
+  "title": "GOOD MOURNING",
+  "channels": [
+   "UCAhFa2moEt5owcZRbqnF9eA",
+   "UCGuE0TrBNIZKfordUwAQe2w",
+   "UCM046A_jnoUK36hiWVwUR2w",
+   "UCYa01rVdph2MTpSw41Ugdng",
+   "UCiGyMCH1p9DE2PIoSbcrvsQ"
+  ],
+  "views": 124192,
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-12-11"
+ },
+ "이영훈|환희": {
+  "artist": "이영훈",
+  "title": "환희",
+  "channels": [
+   "UC0BYRvc56Y1Wikp-R2y4jSw",
+   "UCOqSTwW-r-Z_iDyXEG22pRQ",
+   "UCZaxtcrLDEOFeYlfa41p6Ww",
+   "UCgp1DN5kDI_fuC8KxxFWRoQ",
+   "UCylvD44Ks75w-jTw4ie3Crg"
+  ],
+  "views": 102040,
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-12-11"
+ },
+ "shadowbyyoongi": {
+  "artist": "PLAVE x RIIZE Lowkey",
+  "title": "ShadowByYoongi",
+  "channels": [
+   "UC6Dot0dgBH9odsD_XKhci_w"
+  ],
+  "views": 100244,
+  "first_seen": "2026-07-26",
+  "last_seen": "2026-12-11"
+ },
+ "트레저|들어와": {
+  "artist": "트레저",
+  "title": "들어와",
+  "channels": [
+   "UC0DNw2habZpRKGwVP1_T3EA"
+  ],
+  "views": 10,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-11"
+ },
+ "dramaostballad": {
+  "artist": "다시 사랑을 시작하는 분께",
+  "title": "Drama OST Ballad",
+  "channels": [
+   "UC5Hns0sthdlkMGDT35FCBjw"
+  ],
+  "views": 65,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-11"
+ },
+ "loveoptions": {
+  "artist": "261122 BESTie",
+  "title": "Love Options",
+  "channels": [
+   "UCQLfhv_7w8aa7GDigjxOjVw",
+   "UCe52oeb7Xv_KaJsEzcKXJJg",
+   "UClW1r06k_dnZbJNhIg2SXjw"
+  ],
+  "views": 3530112,
+  "first_seen": "2026-10-08",
+  "last_seen": "2026-12-11"
+ },
+ "unspecial": {
+  "artist": "태연",
+  "title": "Unspecial",
+  "channels": [
+   "UCZaxtcrLDEOFeYlfa41p6Ww",
+   "UCoBcjaSab_CLwBOKe-8Fvjw",
+   "UCsUF6gtb0t4r-XF6yoZQtfA"
+  ],
+  "views": 62254,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-11"
+ },
+ "bluesidebyhope": {
+  "artist": "ILLIT POP",
+  "title": "BluesideByHope",
+  "channels": [
+   "UCbRhLgTam6fq0e5haDm6teg"
+  ],
+  "views": 40599,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-11"
+ },
+ "kaseeverybodymove": {
+  "artist": "EXO",
+  "title": "KASE Everybody Move",
+  "channels": [
+   "UC6Dot0dgBH9odsD_XKhci_w"
+  ],
+  "views": 20862,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-11"
+ },
+ "rokreserveforce": {
+  "artist": "고라니 강림식",
+  "title": "ROK Reserve Force",
+  "channels": [
+   "UCx-BEe7u3-ZJWhk7ZUjaK-Q"
+  ],
+  "views": 16454,
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-12-11"
+ },
+ "부엉할머니가읽어주는8가지이야기": {
+  "artist": "잠자리 영어 동화",
+  "title": "부엉 할머니가 읽어 주는 8가지 이야기",
+  "channels": [
+   "UCbkyp3dfEPRiNNOlrT2j5fw"
+  ],
+  "views": 7430,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-11"
+ },
+ "또날아왔대|인디포크": {
+  "artist": "또 날아왔대",
+  "title": "인디 포크",
+  "channels": [
+   "UCr6y1WjF_RedvrRQqO3vKWg"
+  ],
+  "views": 4,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "문하나만|인디록": {
+  "artist": "문 하나만",
+  "title": "인디 록",
+  "channels": [
+   "UCr6y1WjF_RedvrRQqO3vKWg"
+  ],
+  "views": 0,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "잔잔한통기타인디노래": {
+  "artist": "구역질 나게 눈부신",
+  "title": "잔잔한 통기타 인디 노래",
+  "channels": [
+   "UCZsL35iye_EGRAwHa8CHKYw"
+  ],
+  "views": 5,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "자필모던인디록mv": {
+  "artist": "자라지 못한 어른",
+  "title": "자필 모던 인디 록 MV",
+  "channels": [
+   "UCu7vPE3gZIdqOUHAdx4E5kw"
+  ],
+  "views": 8,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "nostalgicindierock": {
+  "artist": "Somewhere in Yesterday",
+  "title": "Nostalgic Indie Rock",
+  "channels": [
+   "UC7w95dgibSlMXQeSBLW7bGw"
+  ],
+  "views": 4,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "은환|캔버스": {
+  "artist": "은환",
+  "title": "캔버스",
+  "channels": [
+   "UCcALtoEffMC6HPlcKE6T7mw"
+  ],
+  "views": 155,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "footprints|발자국": {
+  "artist": "👣 Footprints",
+  "title": "발자국",
+  "channels": [
+   "UCBhs38SYfz2VyWHZfMa2mRQ"
+  ],
+  "views": 799,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "yahori": {
+  "artist": "이별하러 가는 길",
+  "title": "YAHORI",
+  "channels": [
+   "UCBoRFBWNBI4XWUh5XihhtZA"
+  ],
+  "views": 19,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "단추넷|인디밴드": {
+  "artist": "단추 넷",
+  "title": "인디 밴드",
+  "channels": [
+   "UCVBGfadXbwn7K5u3_1Bmbbw"
+  ],
+  "views": 3,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-11"
+ },
+ "창가의초여름|발라드": {
+  "artist": "창가의 초여름",
+  "title": "발라드",
+  "channels": [
+   "UCr_cx4-CIUtwk95cFYiyeGA"
+  ],
+  "views": 0,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-11"
+ },
+ "그대는그대로": {
+  "artist": "느슨히",
+  "title": "그대는 그대로",
+  "channels": [
+   "UClJPxfj3eiI4bkkaf34WXJg"
+  ],
+  "views": 269,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-11"
+ },
+ "네속도에맞춰|마루j": {
+  "artist": "네 속도에 맞춰",
+  "title": "마루J",
+  "channels": [
+   "UCEyGhg3rQTtxS-msRT6uTGA"
+  ],
+  "views": 73,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-11"
+ },
+ "울지말고들어가사노래사랑노래인디음악": {
+  "artist": "오늘만은",
+  "title": "울지말고들어 가사노래 사랑노래 인디음악",
+  "channels": [
+   "UCDgIPSM-kf7bBKmxwl4qx6Q"
+  ],
+  "views": 7638,
+  "first_seen": "2026-11-25",
+  "last_seen": "2026-12-11"
+ },
+ "그리움과따뜻함이흐르는한국어인디포크": {
+  "artist": "평범한 하루의 한가운데",
+  "title": "그리움과 따뜻함이 흐르는 한국어 인디포크",
+  "channels": [
+   "UC4G3h27Gq6_BTTBdH7X2jfQ"
+  ],
+  "views": 17,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-11"
+ },
+ "내가왜거짓말쟁이야|거짓말쟁이": {
+  "artist": "내가 왜, 거짓말쟁이야?",
+  "title": "거짓말쟁이",
+  "channels": [
+   "UCijuaCVouM_ZBHOmfvNbtyw"
+  ],
+  "views": 1387,
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-11"
+ },
+ "울지말고들어가사노래감성발라드인디음악": {
+  "artist": "오늘만은",
+  "title": "울지말고들어 가사노래 감성발라드 인디음악",
+  "channels": [
+   "UCDgIPSM-kf7bBKmxwl4qx6Q"
+  ],
+  "views": 2265,
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-11"
+ },
+ "진해질생각없어": {
+  "artist": "채도 0",
+  "title": "진해질 생각 없어",
+  "channels": [
+   "UCKGisnVcxhrZRQ-BeeUlxGw"
+  ],
+  "views": 790,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-11"
+ },
+ "살아가는모든어른들에게": {
+  "artist": "그저 한 사람",
+  "title": "살아가는 모든 어른들에게",
+  "channels": [
+   "UCT4B8QOWyHDeDSU95wbCyYQ"
+  ],
+  "views": 152,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-11"
+ },
+ "삭제할수없는파일입니다인디음악얼터너티브노래추천": {
+  "artist": "BlackBox.exe",
+  "title": "삭제할 수 없는 파일입니다. 인디음악 얼터너티브 노래추천",
+  "channels": [
+   "UCNuzT1KRZSbJcvy3eB6Re6A"
+  ],
+  "views": 615,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-11"
+ },
+ "잔향기록kpopmusic인디음악새벽감성감성음악": {
+  "artist": "후회",
+  "title": "잔향기록 kpop music 인디음악 새벽감성 감성음악",
+  "channels": [
+   "UCO_7eOngqmO-pY8LsEyQNpw"
+  ],
+  "views": 149,
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-11"
+ },
+ "열심히살았는데제자리인사람들에게": {
+  "artist": "나만 그런건가요?",
+  "title": "열심히 살았는데 제자리인 사람들에게",
+  "channels": [
+   "UC566vCjatKSwkqxHO8PalIw"
+  ],
+  "views": 161,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-11"
+ },
+ "혼자버티는밤에듣는인디발라드": {
+  "artist": "괜찮아요",
+  "title": "혼자 버티는 밤에 듣는 인디 발라드",
+  "channels": [
+   "UCQv1_toaE3i76DLfD4DPqcw"
+  ],
+  "views": 303,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-11"
+ },
+ "겨울감성어쿠스틱인디발라드": {
+  "artist": "❄️ 아이유에게 주고 싶다",
+  "title": "겨울 감성 어쿠스틱 인디 발라드",
+  "channels": [
+   "UCEKlPXgiuypHyZ2D4J5w3kw"
+  ],
+  "views": 345,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-11"
+ },
+ "버거운하루를건너는청춘인디8곡": {
+  "artist": "내일은 조금 넓기를",
+  "title": "버거운 하루를 건너는 청춘 인디 8곡",
+  "channels": [
+   "UCC8JO9hqFLjK6qgX6uAKB7w"
+  ],
+  "views": 94,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-11"
+ },
+ "이름없는계절딩고뮤직dingomusic": {
+  "artist": "전세연",
+  "title": "이름 없는 계절 딩고뮤직 dingo Music",
+  "channels": [
+   "UCAqufvq0ikyH5jYbo5XB2TA",
+   "UCtCiO5t2voB14CmZKTkIzPQ"
+  ],
+  "views": 85287,
+  "first_seen": "2026-11-26",
+  "last_seen": "2026-12-11"
+ },
+ "개그콘서트gagconcert": {
+  "artist": "노래 가사를 이렇게 표현한다고?ㅋㅋㅋ",
+  "title": "개그콘서트 Gagconcert",
+  "channels": [
+   "UCzT7nHtzVqwiarTH8sqHaJA"
+  ],
+  "views": 54907,
+  "first_seen": "2026-10-31",
+  "last_seen": "2026-12-11"
+ },
+ "yena|사쿠란보": {
+  "artist": "YENA",
+  "title": "사쿠란보",
+  "channels": [
+   "UCWWh6EeZnS5H81atqzJ0bxw",
+   "UCpHqNQR0Z24etHcJOnNaiAg"
+  ],
+  "views": 43946,
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-12-11"
+ },
+ "생각을멈추다보면": {
+  "artist": "최유리",
+  "title": "생각을 멈추다 보면",
+  "channels": [
+   "UCKNZsAeQXpvI-Mpoc0ZKhsA",
+   "UCbrf6NXksr1OAIj2xdxZQIg",
+   "UCvk29hfzLWlDbCKQqSot-Eg",
+   "UCx9fycZQ7foS91pdVyOfmCQ",
+   "UCyUnjor6wyRA2Xt3fFwnf6w"
+  ],
+  "views": 40581,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-12-11"
+ },
+ "래원|먼치킨": {
+  "artist": "래원",
+  "title": "먼치킨",
+  "channels": [
+   "UCa9JzX_twvkPH_Z42XKcnOA",
+   "UCi5u2xTzKv4vQY3Fqse9MtA",
+   "UCjkAUepNIui75R0Eq1JYIDA"
+  ],
+  "views": 23324,
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-12-11"
+ },
  "米津玄師|lady": {
   "artist": "米津玄師",
   "title": "LADY",
@@ -91,41 +747,6 @@
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-10"
  },
- "shadowbyyoongi": {
-  "artist": "BIGBANG GiiiRIP",
-  "title": "ShadowByYoongi",
-  "channels": [
-   "UC6Dot0dgBH9odsD_XKhci_w"
-  ],
-  "views": 1695501,
-  "first_seen": "2026-07-26",
-  "last_seen": "2026-12-10"
- },
- "bigbang|기립": {
-  "artist": "BIGBANG",
-  "title": "기립",
-  "channels": [
-   "UCE7oF-xa-jZ8-V-bvunafFw",
-   "UCGuE0TrBNIZKfordUwAQe2w",
-   "UCZaxtcrLDEOFeYlfa41p6Ww",
-   "UCbD8EppRX3ZwJSou-TVo90A",
-   "UCoBcjaSab_CLwBOKe-8Fvjw",
-   "UCqFcWKYAO26AQVUbSfTQS5g"
-  ],
-  "views": 6459009,
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-12-10"
- },
- "꿈꾸던어른이되었나요": {
-  "artist": "머무르 MEOMURU",
-  "title": "꿈꾸던 어른이 되었나요?",
-  "channels": [
-   "UCI0ABmBMxulkhpB9WGYlcUA"
-  ],
-  "views": 513586,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-12-10"
- },
  "화이트크리스마스|곡친러": {
   "artist": "화이트크리스마스",
   "title": "곡친러",
@@ -207,44 +828,6 @@
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-10"
  },
- "hudsonstone": {
-  "artist": "💖재능 미쳐버린 15살 청년",
-  "title": "Hudson Stone",
-  "channels": [
-   "UCg86gCCgZGWkoHk8c015cQQ"
-  ],
-  "views": 222782,
-  "first_seen": "2026-11-29",
-  "last_seen": "2026-12-10"
- },
- "goodmourning": {
-  "artist": "ASH ISLAND",
-  "title": "GOOD MOURNING",
-  "channels": [
-   "UCAhFa2moEt5owcZRbqnF9eA",
-   "UCGuE0TrBNIZKfordUwAQe2w",
-   "UCM046A_jnoUK36hiWVwUR2w",
-   "UCYa01rVdph2MTpSw41Ugdng",
-   "UCiGyMCH1p9DE2PIoSbcrvsQ"
-  ],
-  "views": 121937,
-  "first_seen": "2026-11-28",
-  "last_seen": "2026-12-10"
- },
- "이영훈|환희": {
-  "artist": "이영훈",
-  "title": "환희",
-  "channels": [
-   "UC0BYRvc56Y1Wikp-R2y4jSw",
-   "UCOqSTwW-r-Z_iDyXEG22pRQ",
-   "UCZaxtcrLDEOFeYlfa41p6Ww",
-   "UCgp1DN5kDI_fuC8KxxFWRoQ",
-   "UCylvD44Ks75w-jTw4ie3Crg"
-  ],
-  "views": 99538,
-  "first_seen": "2026-11-29",
-  "last_seen": "2026-12-10"
- },
  "듣자마자해적왕되는웅장함|ateez": {
   "artist": "🔥듣자마자 해적왕 되는 웅장함",
   "title": "ATEEZ",
@@ -252,26 +835,6 @@
    "UCg86gCCgZGWkoHk8c015cQQ"
   ],
   "views": 97702,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- "트레저|들어와": {
-  "artist": "트레저",
-  "title": "들어와",
-  "channels": [
-   "UC0DNw2habZpRKGwVP1_T3EA"
-  ],
-  "views": 1,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- "dramaostballad": {
-  "artist": "다시 사랑을 시작하는 분께",
-  "title": "Drama OST Ballad",
-  "channels": [
-   "UC5Hns0sthdlkMGDT35FCBjw"
-  ],
-  "views": 22,
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-10"
  },
@@ -305,158 +868,6 @@
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-10"
  },
- "loveoptions": {
-  "artist": "BESTie",
-  "title": "Love Options",
-  "channels": [
-   "UCe52oeb7Xv_KaJsEzcKXJJg"
-  ],
-  "views": 3125169,
-  "first_seen": "2026-10-08",
-  "last_seen": "2026-12-10"
- },
- "unspecial": {
-  "artist": "태연",
-  "title": "Unspecial",
-  "channels": [
-   "UCZaxtcrLDEOFeYlfa41p6Ww",
-   "UCoBcjaSab_CLwBOKe-8Fvjw",
-   "UCsUF6gtb0t4r-XF6yoZQtfA"
-  ],
-  "views": 58505,
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-10"
- },
- "bluesidebyhope": {
-  "artist": "ILLIT POP",
-  "title": "BluesideByHope",
-  "channels": [
-   "UCbRhLgTam6fq0e5haDm6teg"
-  ],
-  "views": 40344,
-  "first_seen": "2026-12-08",
-  "last_seen": "2026-12-10"
- },
- "rokreserveforce": {
-  "artist": "심폐소생 Knight",
-  "title": "ROK Reserve Force",
-  "channels": [
-   "UCx-BEe7u3-ZJWhk7ZUjaK-Q"
-  ],
-  "views": 22691,
-  "first_seen": "2026-11-16",
-  "last_seen": "2026-12-10"
- },
- "kaseeverybodymove": {
-  "artist": "EXO",
-  "title": "KASE Everybody Move",
-  "channels": [
-   "UC6Dot0dgBH9odsD_XKhci_w"
-  ],
-  "views": 20595,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- "단추넷|인디밴드": {
-  "artist": "단추 넷",
-  "title": "인디 밴드",
-  "channels": [
-   "UCVBGfadXbwn7K5u3_1Bmbbw"
-  ],
-  "views": 3,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- "창가의초여름|발라드": {
-  "artist": "창가의 초여름",
-  "title": "발라드",
-  "channels": [
-   "UCr_cx4-CIUtwk95cFYiyeGA"
-  ],
-  "views": 0,
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
- },
- "그대는그대로": {
-  "artist": "느슨히",
-  "title": "그대는 그대로",
-  "channels": [
-   "UClJPxfj3eiI4bkkaf34WXJg"
-  ],
-  "views": 261,
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
- },
- "네속도에맞춰|마루j": {
-  "artist": "네 속도에 맞춰",
-  "title": "마루J",
-  "channels": [
-   "UCEyGhg3rQTtxS-msRT6uTGA"
-  ],
-  "views": 70,
-  "first_seen": "2026-12-08",
-  "last_seen": "2026-12-10"
- },
- "울지말고들어가사노래사랑노래인디음악": {
-  "artist": "오늘만은",
-  "title": "울지말고들어 가사노래 사랑노래 인디음악",
-  "channels": [
-   "UCDgIPSM-kf7bBKmxwl4qx6Q"
-  ],
-  "views": 7630,
-  "first_seen": "2026-11-25",
-  "last_seen": "2026-12-10"
- },
- "그리움과따뜻함이흐르는한국어인디포크": {
-  "artist": "평범한 하루의 한가운데",
-  "title": "그리움과 따뜻함이 흐르는 한국어 인디포크",
-  "channels": [
-   "UC4G3h27Gq6_BTTBdH7X2jfQ"
-  ],
-  "views": 16,
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-10"
- },
- "버거운하루를건너는청춘인디8곡": {
-  "artist": "내일은 조금 넓기를",
-  "title": "버거운 하루를 건너는 청춘 인디 8곡",
-  "channels": [
-   "UCC8JO9hqFLjK6qgX6uAKB7w"
-  ],
-  "views": 93,
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
- },
- "내가왜거짓말쟁이야|거짓말쟁이": {
-  "artist": "내가 왜, 거짓말쟁이야?",
-  "title": "거짓말쟁이",
-  "channels": [
-   "UCijuaCVouM_ZBHOmfvNbtyw"
-  ],
-  "views": 1254,
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-12-10"
- },
- "울지말고들어가사노래감성발라드인디음악": {
-  "artist": "오늘만은",
-  "title": "울지말고들어 가사노래 감성발라드 인디음악",
-  "channels": [
-   "UCDgIPSM-kf7bBKmxwl4qx6Q"
-  ],
-  "views": 2265,
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-12-10"
- },
- "진해질생각없어": {
-  "artist": "채도 0",
-  "title": "진해질 생각 없어",
-  "channels": [
-   "UCKGisnVcxhrZRQ-BeeUlxGw"
-  ],
-  "views": 790,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
  "부축해줘|느린오차": {
   "artist": "부축해줘",
   "title": "느린 오차",
@@ -465,128 +876,6 @@
   ],
   "views": 147,
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
- },
- "살아가는모든어른들에게": {
-  "artist": "그저 한 사람",
-  "title": "살아가는 모든 어른들에게",
-  "channels": [
-   "UCT4B8QOWyHDeDSU95wbCyYQ"
-  ],
-  "views": 146,
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-10"
- },
- "삭제할수없는파일입니다인디음악얼터너티브노래추천": {
-  "artist": "BlackBox.exe",
-  "title": "삭제할 수 없는 파일입니다. 인디음악 얼터너티브 노래추천",
-  "channels": [
-   "UCNuzT1KRZSbJcvy3eB6Re6A"
-  ],
-  "views": 615,
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-10"
- },
- "잔향기록kpopmusic인디음악새벽감성감성음악": {
-  "artist": "후회",
-  "title": "잔향기록 kpop music 인디음악 새벽감성 감성음악",
-  "channels": [
-   "UCO_7eOngqmO-pY8LsEyQNpw"
-  ],
-  "views": 145,
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-10"
- },
- "열심히살았는데제자리인사람들에게": {
-  "artist": "나만 그런건가요?",
-  "title": "열심히 살았는데 제자리인 사람들에게",
-  "channels": [
-   "UC566vCjatKSwkqxHO8PalIw"
-  ],
-  "views": 160,
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
- },
- "혼자버티는밤에듣는인디발라드": {
-  "artist": "괜찮아요",
-  "title": "혼자 버티는 밤에 듣는 인디 발라드",
-  "channels": [
-   "UCQv1_toaE3i76DLfD4DPqcw"
-  ],
-  "views": 303,
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
- },
- "겨울감성어쿠스틱인디발라드": {
-  "artist": "❄️ 아이유에게 주고 싶다",
-  "title": "겨울 감성 어쿠스틱 인디 발라드",
-  "channels": [
-   "UCEKlPXgiuypHyZ2D4J5w3kw"
-  ],
-  "views": 341,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- "yena|사쿠란보": {
-  "artist": "YENA",
-  "title": "사쿠란보",
-  "channels": [
-   "UCWWh6EeZnS5H81atqzJ0bxw",
-   "UCpHqNQR0Z24etHcJOnNaiAg"
-  ],
-  "views": 41986,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-12-10"
- },
- "래원|먼치킨": {
-  "artist": "래원",
-  "title": "먼치킨",
-  "channels": [
-   "UCRBqXWuOYx6i89DnUDguhtQ",
-   "UC_TZbcv_bKyhg_6EKjBw1cQ",
-   "UCa9JzX_twvkPH_Z42XKcnOA",
-   "UCi5u2xTzKv4vQY3Fqse9MtA",
-   "UCjkAUepNIui75R0Eq1JYIDA"
-  ],
-  "views": 25767,
-  "first_seen": "2026-11-19",
-  "last_seen": "2026-12-10"
- },
- "생각을멈추다보면": {
-  "artist": "최유리",
-  "title": "생각을 멈추다 보면",
-  "channels": [
-   "UCKNZsAeQXpvI-Mpoc0ZKhsA",
-   "UCQuk8-1U8LlxkDm5BIddgYQ",
-   "UCV_epdYPv7YhdnWBrMHEFIw",
-   "UCbrf6NXksr1OAIj2xdxZQIg",
-   "UCvk29hfzLWlDbCKQqSot-Eg",
-   "UCx9fycZQ7foS91pdVyOfmCQ",
-   "UCyUnjor6wyRA2Xt3fFwnf6w"
-  ],
-  "views": 40504,
-  "first_seen": "2026-11-20",
-  "last_seen": "2026-12-10"
- },
- "이름없는계절딩고뮤직dingomusic": {
-  "artist": "전세연",
-  "title": "이름 없는 계절 딩고뮤직 dingo Music",
-  "channels": [
-   "UCAqufvq0ikyH5jYbo5XB2TA",
-   "UCtCiO5t2voB14CmZKTkIzPQ"
-  ],
-  "views": 85168,
-  "first_seen": "2026-11-26",
-  "last_seen": "2026-12-10"
- },
- "개그콘서트gagconcert": {
-  "artist": "노래 가사를 이렇게 표현한다고?ㅋㅋㅋ",
-  "title": "개그콘서트 Gagconcert",
-  "channels": [
-   "UCzT7nHtzVqwiarTH8sqHaJA"
-  ],
-  "views": 54846,
-  "first_seen": "2026-10-31",
   "last_seen": "2026-12-10"
  },
  "2ffect|객관식": {
@@ -606,17 +895,6 @@
    "UC_PGr2qBiSS9BwW_RrLbJTg"
   ],
   "views": 784,
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09"
- },
- "이무진|파스텔": {
-  "artist": "이무진",
-  "title": "파스텔",
-  "channels": [
-   "UC0BYRvc56Y1Wikp-R2y4jSw",
-   "UCgp1DN5kDI_fuC8KxxFWRoQ"
-  ],
-  "views": 9,
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-09"
  },
@@ -775,16 +1053,6 @@
   ],
   "views": 87878,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-09"
- },
- "부엉할머니가읽어주는8가지이야기": {
-  "artist": "잠자리 영어 동화",
-  "title": "부엉 할머니가 읽어 주는 8가지 이야기",
-  "channels": [
-   "UCbkyp3dfEPRiNNOlrT2j5fw"
-  ],
-  "views": 5155,
-  "first_seen": "2026-12-09",
   "last_seen": "2026-12-09"
  },
  "가장따뜻한캐롤|크리스마스": {
@@ -2344,16 +2612,6 @@
    "UC9gW9sW810CIzXvPO707-hA"
   ],
   "views": 34,
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
- },
- "라운지재즈그랜드힐탑호텔의하룻밤": {
-  "artist": "스펙쌓기 Spec Stacking",
-  "title": "라운지 재즈 그랜드 힐탑 호텔의 하룻밤",
-  "channels": [
-   "UCprDFBRaN0dJQirZJ3ZoM7g"
-  ],
-  "views": 1,
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03"
  },
@@ -7582,256 +7840,5 @@
   "views": 3,
   "first_seen": "2026-11-10",
   "last_seen": "2026-11-11"
- },
- "너무아저씨가쓴같대요폭소만발비하인드": {
-  "artist": "프리미어 GV",
-  "title": "너무 아저씨가 쓴 같대요 폭소 만발 비하인드",
-  "channels": [
-   "UCO4xm7Q51HxAOe1u9ACDSMA"
-  ],
-  "views": 0,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "흔들리는꽃들속에서네샴푸향이느껴진거야": {
-  "artist": "장범준",
-  "title": "흔들리는 꽃들 속에서 네 샴푸향이 느껴진거야",
-  "channels": [
-   "UC6-hYaRxvyx94NwRYEZiNcQ"
-  ],
-  "views": 4,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "김민석|취중고백": {
-  "artist": "김민석",
-  "title": "취중고백",
-  "channels": [
-   "UC6-hYaRxvyx94NwRYEZiNcQ"
-  ],
-  "views": 9,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "씨엔블루|달리기": {
-  "artist": "씨엔블루",
-  "title": "달리기",
-  "channels": [
-   "UCgp1DN5kDI_fuC8KxxFWRoQ"
-  ],
-  "views": 2,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "lovesick": {
-  "artist": "CHAERYEONG",
-  "title": "Lovesick",
-  "channels": [
-   "UCgp1DN5kDI_fuC8KxxFWRoQ"
-  ],
-  "views": 1,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "비에젖은주막집|박재홍노래": {
-  "artist": "비에젖은주막집",
-  "title": "박재홍 노래",
-  "channels": [
-   "UCBo9bhyB_RBod_OAwuEKRmA"
-  ],
-  "views": 1,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "17곡노래몰아듣기10": {
-  "artist": "♣♣ 참고은",
-  "title": "17곡 노래 몰아 듣기 -10- ♣♣",
-  "channels": [
-   "UCEDBWjJtHrCy1HYjKxwzxCA"
-  ],
-  "views": 199,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "with|리센느": {
-  "artist": "With",
-  "title": "리센느",
-  "channels": [
-   "UCWgYP_gdOuDqbplrg7JHL8w"
-  ],
-  "views": 10220,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "우리만의언어로": {
-  "artist": "NAEWON",
-  "title": "우리만의 언어로",
-  "channels": [
-   "UCM046A_jnoUK36hiWVwUR2w"
-  ],
-  "views": 1062,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "a2olite틀린영어고치기": {
-  "artist": "NEON",
-  "title": "A2O LITE & 틀린 영어 고치기 🩵",
-  "channels": [
-   "UCmoUsPP4mD9-PPdRmeUI05A"
-  ],
-  "views": 714591,
-  "first_seen": "2026-10-21",
-  "last_seen": "2026-11-10"
- },
- "한서화|차가운손": {
-  "artist": "한서화",
-  "title": "차가운 손",
-  "channels": [
-   "UCcK4eczzyQKmRNMg5hwpVuw"
-  ],
-  "views": 0,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "눈물나는날에는l": {
-  "artist": "푸른하늘",
-  "title": "눈물나는 날에는 l",
-  "channels": [
-   "UCFYi06jyOHPcxjNmkH1ZoKw"
-  ],
-  "views": 146,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "yangpd": {
-  "artist": "지나가 주세요",
-  "title": "Yang PD",
-  "channels": [
-   "UC4oUhgjkmLjPyK2EUy2xlyg"
-  ],
-  "views": 134,
-  "first_seen": "2026-11-09",
-  "last_seen": "2026-11-10"
- },
- "서약|김기태": {
-  "artist": "서약",
-  "title": "김기태",
-  "channels": [
-   "UCt_a47nXKzjQiqrUr74QRLw"
-  ],
-  "views": 1318,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "내일도너와조금더가까이서": {
-  "artist": "好きって言ったら",
-  "title": "내일도 너와, 조금 더 가까이서",
-  "channels": [
-   "UCrg99XKeToNbMMbxAoSF7kw"
-  ],
-  "views": 52,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "homekpop노래추천음악추천fyp": {
-  "artist": "권미래",
-  "title": "Home kpop 노래추천 음악추천 fyp",
-  "channels": [
-   "UC4rKuC-NG37yo6AgMDFu3XQ"
-  ],
-  "views": 222,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "배이hotnunbothered태연한뒤의진심": {
-  "artist": "설윤",
-  "title": "배이 Hot n Unbothered 태연한 뒤의 진심",
-  "channels": [
-   "UCwiLxZedSpvTn4A7I-Ze3lg"
-  ],
-  "views": 1239,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "굳은살kpop노래추천음악추천fyp": {
-  "artist": "박호경 & 유혁",
-  "title": "굳은살 kpop 노래추천 음악추천 fyp",
-  "channels": [
-   "UC4rKuC-NG37yo6AgMDFu3XQ"
-  ],
-  "views": 156,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "다섯시간의조각들kpop노래추천음악추천fyp": {
-  "artist": "티아이오티",
-  "title": "다섯시간의 조각들 kpop 노래추천 음악추천 fyp",
-  "channels": [
-   "UC4rKuC-NG37yo6AgMDFu3XQ"
-  ],
-  "views": 154,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "넌나의첫사랑": {
-  "artist": "박연",
-  "title": "넌 나의 첫사랑",
-  "channels": [
-   "UCZaxtcrLDEOFeYlfa41p6Ww"
-  ],
-  "views": 133,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "방탄소년단|봄날": {
-  "artist": "방탄소년단",
-  "title": "봄날",
-  "channels": [
-   "UC6-hYaRxvyx94NwRYEZiNcQ"
-  ],
-  "views": 177,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "hypeboy": {
-  "artist": "NewJeans",
-  "title": "Hype Boy",
-  "channels": [
-   "UC6-hYaRxvyx94NwRYEZiNcQ"
-  ],
-  "views": 370,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "1997년강남역뉴욕제과앞에서보자relaxingjazz": {
-  "artist": "가을 재즈",
-  "title": "1997년 강남역, 뉴욕제과 앞에서 보자 Relaxing Jazz",
-  "channels": [
-   "UC2P9Ml9dsnJzustlgh4nn8Q"
-  ],
-  "views": 4,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "보고싶어도닿을수없는그리움": {
-  "artist": "할머니 💜",
-  "title": "보고 싶어도 닿을 수 없는 그리움",
-  "channels": [
-   "UC3cNI1TR-gdW7zvmz_zzY6A"
-  ],
-  "views": 238,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10"
- },
- "박재정|계절의끝": {
-  "artist": "박재정",
-  "title": "계절의 끝",
-  "channels": [
-   "UCkp1QFC2-FDs-LZymUdfMgg",
-   "UCx4gTnBLHwIbOtsSXDCYg2A"
-  ],
-  "views": 12765,
-  "first_seen": "2026-09-30",
-  "last_seen": "2026-11-10"
  }
 }
